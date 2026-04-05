@@ -1,0 +1,14 @@
+{
+  "extends": "@my-better-t-app/config/tsconfig.base.json",
+  "compilerOptions": {
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "dist",
+    "composite": true,
+    "strictNullChecks": true,
+    "moduleResolution": "bundler",
+    "module": "esnext",
+    "target": "ES2017"
+  }
+}
